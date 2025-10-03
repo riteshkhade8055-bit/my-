@@ -1,0 +1,56 @@
+﻿Activity No. 3
+Name:Ritesh Khade
+Course:Computer Engineering
+Batch:B
+PRN No:B25CE1096 
+Topic:Electricity Bill Generator
+Project Name:Water Bill Generator
+—---------------------------------------------------------------------------
+Research:An Electricity Bill Generator is a software application designed to calculate the electricity charges for consumers based on their power consumption. The key inputs typically include:
+* Customer details (name, ID, address)
+Units of electricity consumed (kilowatt-hours, kWh)
+The program calculates the total bill by applying a tariff rate system, which often varies depending on the number of units consumed. For example, lower usage might be charged at a cheaper rate, while higher consumption attracts higher rates (tiered pricing).
+Analyse:Water Bill Generator is a program that calculates water charges based on usage. It takes customer details and water consumption as input, then applies tiered rates (different prices for different usage levels) to compute the total bill. The program outputs the customer info and the bill amount.
+
+
+Algorithm:An algorithm for a water bill calculation typically follows a tiered or block rate structure, where the price per unit of water increases as consumption rises. The specific rates and tiers vary by utility company, but the basic steps are consistent.
+Problem Statement:Manual calculation of water bills based on consumption is time-consuming and prone to errors, especially when multiple rate slabs apply for different levels of usage. This often leads to inaccurate billing and customer dissatisfaction.
+Build:
+#include <stdio.h>
+
+
+int main() {
+    char name[50];
+    int customer_id;
+    printf("**WATER ELECTRICITY BILL**\n") ; 
+    printf("\n");
+    printf("price of water follows this chart:\n");
+    printf("cold water=10 rupees per litre\n");
+    printf("hot water=15 rupees per litre\n");
+    printf("instruction:once you paid money then dont get refund");
+    printf("******************************************************************************\n");
+    printf("Name:Ritesh Khade\n");
+    printf("mobile no.=8055363796\n");
+    printf("Payment Mode:Online\n");
+    printf("-----------------------------------------------------------------------------\n");
+    printf("amount of water consumed =10litre\n");
+    printf("Type Of Water:Hot\n");
+    printf("bill=150rs\n");
+    printf("gst on water 18%\n");
+    printf("maintanence of water consumption machine=20rs\n");
+    printf("amount generated is 200\n ");
+   printf("$$There is special discount for regular customer$$\n");
+   printf("50 rs off on transition (amount is minimum 200)\n");
+   printf("******************************************************************************\n");
+   printf("Final Bill=150rs\n");
+printf("----------------------------------------------------------------------------------\n");
+printf("Thank You!!!\n");
+printf("**Visit Again**");
+
+
+    return 0;
+}
+
+
+Testing:To test for issues leading to a "water bill," you can either check your physical meter for leaks, check for leaks in your home's plumbing, or verify the accuracy of the meter's recording by conducting a controlled water usage test. 
+Implementation:
